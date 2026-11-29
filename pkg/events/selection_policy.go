@@ -219,7 +219,7 @@ func (id PolicyID) ID() PolicyID {
 }
 
 func (id PolicyID) String() string {
-	return id.String()
+	return uuid.UUID(id).String()
 }
 
 // NewCountingWindowPolicy creates a new CountingWindowPolicy

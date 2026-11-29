@@ -16,6 +16,8 @@ This project provides a lightweight, generic, in-memory, and type-safe streaming
 
 This project's primary purpose was for the authors to explore concurrency in Go (channels, mutexes, etc.), rather than to build a feature-complete, production-grade stream processing system. Consequently, performance optimizations and advanced features like a dedicated query language (e.g., CQL) were not the main focus.
 
+AI coding agents were used to support code generation, bugfixing and patching, albeit to a very small degree.
+
 ## Features
 
 - **Type-Safe Pub/Sub**: Leverages Go generics for type-safe event streams.
