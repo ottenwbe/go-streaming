@@ -15,7 +15,7 @@ import (
 type OperatorID uuid.UUID
 
 func (o OperatorID) String() string {
-	return o.String()
+	return uuid.UUID(o).String()
 }
 
 func NewOperatorID() OperatorID {
